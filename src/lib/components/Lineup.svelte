@@ -57,12 +57,12 @@
 				class="reveal group relative min-h-[60vw] overflow-hidden rounded-[22px] sm:min-h-[52vw] lg:row-span-2 lg:min-h-0"
 			>
 				<img
-					src="/img/vertical.png"
-					alt="Hand-picking ripe cherries on the family farm above Berlín"
-					class="absolute inset-0 h-full w-full object-cover transition-transform duration-[1200ms] ease-[cubic-bezier(0.19,1,0.22,1)] group-hover:scale-105"
+					src="/img/shade-grown-coffee.jpg"
+					alt="Coffee cherries ripening beneath the shade canopy at the family farm above Berlín"
+					class="absolute inset-0 h-full w-full object-cover object-[46%_50%] transition-transform duration-[1200ms] ease-[cubic-bezier(0.19,1,0.22,1)] group-hover:scale-105"
 					loading="lazy"
-					width="1200"
-					height="2000"
+					width="2016"
+					height="1512"
 				/>
 				<div class="from-volcanic/70 absolute inset-0 bg-gradient-to-t via-transparent to-transparent"></div>
 				<!-- <p class="eyebrow text-ivory absolute bottom-6 left-6 sm:bottom-8 sm:left-8">
