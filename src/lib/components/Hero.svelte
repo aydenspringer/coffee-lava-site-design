@@ -73,12 +73,12 @@
 	data-parallax-scope
 	class="grain bg-volcanic relative isolate flex min-h-[100svh] flex-col items-center overflow-hidden pt-32 sm:pt-36 lg:pt-40"
 >
-	<!-- Background: the volcanic highland itself -->
+	<!-- Background: coffee growing beneath the farm's shade canopy -->
 	<div class="absolute inset-0 -z-30">
 		<img
-			src="/img/volcano.jpg"
+			src="/img/shade-grown-coffee.jpg"
 			alt=""
-			class="h-full w-full scale-110 object-cover object-[62%_38%] opacity-40"
+			class="h-full w-full scale-110 object-cover object-[48%_45%] opacity-40"
 			data-parallax="0.1"
 			fetchpriority="high"
 		/>
