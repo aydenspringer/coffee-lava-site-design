@@ -1,0 +1,5 @@
+There is too much text on this page. Let's optimize the design by minimizing the amount of text and being concise. Remember - users do not want to read text. We keep text minimal and focus most on imagery. 
+
+Increase imagery. Copy the hero design from the hero example image. See ref-1-hero and hero-example in references/*
+
+Copy the design section from ref-1-lineup.png as close as possible with out design theme.

@@ -1,0 +1,34 @@
+/Users/aydenspringer/Development/CoffeeLava
+
+Create a new demo site for Coffee Lava.
+
+Inspiration:
+- Mainly: https://stone-sip-roaster.webflow.io/
+- Also: https://www.stokbrew.com/
+- Reference the images in the "reference images" folder
+
+Tech Stack:
+- Svelte
+- Tailwind CSS (for styling)
+- GSAP (for animations; basics with Tailwind is fine)
+- Optionally, use Higgsfield CLI for image creation (or choose from existing images in parent directories)
+
+Resources:
+- "coffee-lava-brand-volcanic.png"
+- "hero-example.webp"
+- Existing Coffee Lava documents and Shopify theme
+
+Process (multi-step):
+
+1. Review existing context, documents, and Shopify theme.
+2. Decide on site copy and required sections. Mirror the layout of https://coffeelava.net/:
+   - Home
+   - About
+   - Products
+   - Values
+3. Decide on the content and language for the site.
+4. Create a brand kit using "coffee-lava-brand-volcanic.png".
+5. Scaffold the application with a design system and the new brand kit.
+6. Build the hero section based on "hero-example.webp".
+7. Use agents and screenshots to verify, screenshots, and build upon the website until it looks perfect. Use the Claude loops.
+```
